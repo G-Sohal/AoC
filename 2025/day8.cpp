@@ -36,6 +36,7 @@ int main() {
         }
     }
     cout << (x1 * x2) << endl;
+    
     // vector<bool> done(n, false);
     // priority_queue<int> sizes;
     // for(int i=0; i<n; i++) {
